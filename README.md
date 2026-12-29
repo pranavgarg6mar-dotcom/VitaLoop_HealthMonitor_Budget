@@ -9,4 +9,7 @@ The MAX30102 code  and DS18B20 codes are complete excluding the fact that fix th
 However  the BLE testing idea has been scrapped  - for it was very tough.
 I will work on the app code when the project qualifies for level 3
 
-The project is a WORK IN PROGRESS - Kindly note everything isnt complete
+The project is a WORK HALTED - Kindly note everything isn't complete 
+
+The reason that the project got halted is that we got rejected so i feel continuing this project is a waste of time. 
+However, in the near future I can see myself returning to this.
